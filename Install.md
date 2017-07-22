@@ -9,8 +9,8 @@ cd /path/to/repository
 git submodule update --init --recursive
 ```
 ### Docker images
-- Install steps [redis (Distributed memory cache)](https://github.com/civictechro/auth-sso/wiki/Docker-images#redis)
-- Install steps [mailcatcher (fake SMTP server)](https://github.com/civictechro/auth-sso/wiki/Docker-images#mailcatcher)
+- Install steps [redis (Distributed memory cache)](https://github.com/civictechro/auth-sso/wiki/Docker#redis)
+- Install steps [mailcatcher (fake SMTP server)](https://github.com/civictechro/auth-sso/wiki/Docker#mailcatcher)
 
 ### Identity server
 - go to `\\auth-sso\src\GovItHub.Auth.Identity`
