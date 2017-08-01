@@ -12,13 +12,18 @@ git submodule update --init --recursive
 - Install steps [redis (Distributed memory cache)](https://github.com/civictechro/auth-sso/wiki/Docker#redis)
 - Install steps [mailcatcher (fake SMTP server)](https://github.com/civictechro/auth-sso/wiki/Docker#mailcatcher)
 
+### General
+- go to `\\auth-sso`
+- open shell (command prompt) and restore all dotnet packages
+```
+dotnet restore
+```
+
 ### Identity server
 - go to `\\auth-sso\src\GovItHub.Auth.Identity`
 - copy file `connectionstrings.Sample.json` as `connectionstrings.json` and update all keys
 - open shell (command prompt) and navigate to `\\auth-sso\src\GovITHub.Auth.Identity`
 ```
-dotnet restore
-dotnet ef database update
 npm install
 bower install
 dotnet run
@@ -30,8 +35,6 @@ dotnet run
 - copy file `connectionstrings.Sample.json` as `connectionstrings.json` and update all keys
 - open shell (command prompt) and navigate to `\\auth-sso\src\GovITHub.Auth.Admin`
 ```
-dotnet restore
-dotnet ef database update
 npm install
 bower install
 dotnet run
