@@ -1,14 +1,14 @@
 This is where you start if you are at the beginning of your journey in the NET Core world. More specific, this is a tutorial for setting up the auth-sso application locally. 
 
-_PS: you're current environment is on Windows 8, 8.1 or 10 for this tutorial :)_
+_PS: you're current environment should be on Windows 8, 8.1 or 10 for this tutorial :)_
 
 ## Environment setup
-### Install MS Visual Studio Community 2015
-- [MSDN](https://msdn.microsoft.com/en-us/library/e2h7fzkw.aspx)
-- [Download](https://www.visualstudio.com/downloads/)
+### Install MS Visual Studio Community 2017
+- [MSDN](https://docs.microsoft.com/en-us/visualstudio/welcome-to-visual-studio)
+- [Download](https://www.visualstudio.com/vs/community/)
 
 ### Install .NET Core SDK & Tools
-- Follow the instructions [here](https://www.microsoft.com/net/core#windowsvs2015)
+- Follow the instructions [here](https://www.microsoft.com/net/core#windowsvs2017)
 - Download current NET Core
  - Go [here](https://www.microsoft.com/net/download/core)
  - Download `.NET Core 1.1 SDK - Installer` for Windows x64 or x86
@@ -27,12 +27,13 @@ Personally, I work with:
 - Command line (checkout, branch, status, pull) + [cmder](http://cmder.net/) instead of `windows command prompt`
 - MS Visual Studio (add, commit, push, view file history, conflict editor)
 
-You can also check some guides to get you started working with `git` and specific concepts:
+If you are new to `git`, here are some concepts & tutorials:
 - http://rogerdudler.github.io/git-guide/
 - https://githowto.com/
+- https://about.gitlab.com/2014/09/29/gitlab-flow/
+- https://www.youtube.com/watch?v=ZDR433b0HJY&feature=youtu.be&t=21m4s
 
 ### Local branch
-
 
 - Create a folder for `civictechro` organization (recommended path: `[drive letter]:\projects\civictechro`)
 - Open command prompt/cmder
@@ -78,18 +79,23 @@ Create a database called sso.
 
 By now, you have created your environment and you are ready to start the application
 
-## Run IdentityServer
-### Prepare dependencies
+### General
 - open command prompt
 - go to `[drive letter]:\projects\civictechro\auth-sso`
 - update submodule dependencies: `git submodule update --init --recursive`
-- `cd src\GovITHub.Auth.Identity`
-- `dotnet restore`
-- `dotnet run`
+- restore all dotnet packages: `dotnet restore`
+
+### Run Identity server
+```
+cd src\GovITHub.Auth.Identity
+npm install
+bower install
+dotnet run
+```
 
 If no error displayed, after you see "Application started. Press Ctrl+C to shut down." you can navigate to http://localhost:5000 to access IdentityServer.
 
-### Development
+### Start development
 - open command prompt and navigate to your repository: `cd path...`
 - grab latest verion `git pull`
 - create a new local branch `git checkout -b ...`
