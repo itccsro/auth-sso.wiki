@@ -8,7 +8,7 @@ Version 1.1:
 - [Download](https://www.microsoft.com/net/download/core#/current)
 
 Installation steps:
-- [Windows](https://www.microsoft.com/net/core#windowsvs2015)
+- [Windows](https://www.microsoft.com/net/core#windowsvs2017)
 - [macos](https://www.microsoft.com/net/core#macos)
 - [Linux](https://www.microsoft.com/net/core#linuxredhat)
  
