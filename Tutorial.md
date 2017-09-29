@@ -56,6 +56,7 @@ All done with the code 📦. You should be able to open the solution in Visual S
 
 ### Database
 Create a database called sso.
+
 Nota : Pe o instanta de MariaDB (10.1.23) am fost nevoi sa creez baza de date cu urmatoarea comanda : 
 `create database sso default CHARACTER set utf8   default COLLATE utf8_general_ci;`
 pentru a evita eroarea "Specified key was too long; max key length is 767 bytes" la initializarea bazei de date.
